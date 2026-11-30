@@ -12,7 +12,7 @@ jobs:
     name: Detect New Changelog Version
     permissions:
       contents: write
-    uses: outoforbitdev/reusable-workflows-library/.github/workflows/detect-new-changelog-version.yml@fb57c9f8cd050cb02fd18b1d28e0fc23e8550a7a # v1.5.1
+    uses: outoforbitdev/reusable-workflows-library/.github/workflows/detect-new-changelog-version.yml@0c6928b48fe4d200c90a4ecda66cde4bf4d7c544 # v1.5.3
   publish:
     name: Publish Release
     needs: detect
