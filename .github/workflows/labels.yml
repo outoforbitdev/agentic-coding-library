@@ -15,6 +15,6 @@ permissions: read-all
 jobs:
   labels:
     # yamllint disable-line rule:line-length
-    uses: outoforbitdev/reusable-workflows-library/.github/workflows/label-manager.yml@b674d318217d98c503fe511058762fb93b0f96d2 # v1.5.2
+    uses: outoforbitdev/reusable-workflows-library/.github/workflows/label-manager.yml@0c6928b48fe4d200c90a4ecda66cde4bf4d7c544 # v1.5.3
     permissions:
       issues: write
